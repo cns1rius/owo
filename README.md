@@ -1,3 +1,3 @@
 # owo
 Twikoo自定义表情列表
-[owo.json](https://cdn.bili33.top/gh/cns1rius/owo/owo.json)
+[owo.json](https://fastly.jsdelivr.net/gh/cns1rius/owo@main/owo.json)
